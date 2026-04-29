@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        tools:context=".BaseActivity">
+
+        <!-- Container untuk SatuFragment (Header) -->
+        <FrameLayout
+            android:id="@+id/containerSatu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Container untuk DuaFragment (Grid Menu) -->
+        <FrameLayout
+            android:id="@+id/containerDua"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Container untuk TigaFragment (Card/Promo) -->
+        <FrameLayout
+            android:id="@+id/containerTiga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Container untuk EmpatFragment (Space Masa Depan) -->
+        <FrameLayout
+            android:id="@+id/containerEmpat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="100dp" />
+
+        <!-- Button tetap dipertahankan agar tidak error di code -->
+        <Button
+            android:id="@+id/btnFragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_margin="16dp"
+            android:text="Tombol Tambahan"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
